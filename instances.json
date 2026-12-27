@@ -43,5 +43,49 @@
         "os": "Windows 10 o superior"
       }
     }
+  },
+  "El HOYO": {
+    "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/los-compas2/files.json",
+     "loadder": {
+      "minecraft_version": "26.3",
+      "loadder_type": "fabric",
+      "loadder_version": "latest"
+    },
+    "verify": true,
+    "ignored": [
+      "config",
+      "logs",
+      "resourcepacks",
+      "options.txt",
+      "optionsof.txt"
+    ],
+    "whitelist": [
+      "MadmaxOr",
+      "23chiusmatius"
+    ],
+    "whitelistActive": true,
+    "status": {
+      "nameServer": "gymrats",
+      "ip": "Gymratas.exaroton.me",
+      "port": 61882
+   },
+    "ui": { "tagline": "Un evento basado en El Hoyo de juans guarnizo", "badge": "Nuevo", "color": "#ff0000", "image": "https://cdn.discordapp.com/attachments/1398498197617381428/1557945330383986779/image.png?ex=6b3122e7&is=6b2fd167&hm=dc2ba94cf2e217cd92f4a7fdf420093114e3cee7892ab6ad85a167f68fde7d88&" },
+
+    "info": {
+      "description": "Un servidor con plugins nacido de un gran grupos de amigos que alguna vez se reunireon juntos a crear grandes proyectos.\nhoy es un mundo desolado y en runinas, entra y crea tus propios imperios, deja ser a tu imaginacion y crea tu propio mundo.\n\nEste servidor cuenta con plugins de supervivencia, ademas de un gran grupo de amigos que te ayudaran a crecer en este mundo.",
+      "group": "tunki-studio",
+      "tags": ["Evento", "Mods", "pvp"],
+      "screenshots": [
+        "https://cdn.discordapp.com/attachments/1398498197617381428/1557945330383986779/image.png?ex=6b3122e7&is=6b2fd167&hm=dc2ba94cf2e217cd92f4a7fdf420093114e3cee7892ab6ad85a167f68fde7d88&"
+      ],
+      "requirements": {
+        "ram_gb": 6,
+        "storage_gb": 4,
+        "java": "21 (se instala solo)",
+        "cpu": "Intel i3 / Ryzen 2",
+        "gpu": "Graficos integrados o grafica dedicada",
+        "os": "Windows 10 o superior"
+      }
+    }
   }
 }
