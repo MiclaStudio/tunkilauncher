@@ -141,6 +141,7 @@
     },
     "info": {
       "description": "Un evento basado en El Hoyo de juans guarnizo",
+      "group": "tunkistudio",
       "tags": [
         "Evento",
         "Nuevo",
