@@ -26,7 +26,7 @@
     },
     "ui": {
       "tagline": "Un servidor con mods para todos",
-      "badge": "Nuevo, Survival",
+      "badge": "Nuevo",
       "color": "#ff0000",
       "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654573817102396/image.png?ex=6b20a67b&is=6b1f54fb&hm=61b025cce431606afd08d39cfc9d6ce9147a621ec523d2cbda7238cf9fd92556&",
       "bgGradient": {
@@ -93,6 +93,10 @@
     "info": {
       "description": "Revive esos tiempos de cuando eras pequeño",
       "group": "tunkistudio",
+      "tags": [
+        "Survival",
+        "Mods"
+      ],
       "downloads": 10000,
       "requirements": {
         "ram_gb": 8,
@@ -130,7 +134,7 @@
     },
     "ui": {
       "tagline": "Un evento basado en El Hoyo de juans guarnizo",
-      "badge": "Evento, Nuevo",
+      "badge": "Evento",
       "color": "#2e7d32",
       "image": "https://cdn.discordapp.com/attachments/1398498197617381428/1557945330383986779/image.png?ex=6b3122e7&is=6b2fd167&hm=dc2ba94cf2e217cd92f4a7fdf420093114e3cee7892ab6ad85a167f68fde7d88&",
       "featured": true
