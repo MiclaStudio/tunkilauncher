@@ -4,19 +4,19 @@
     "ui": { "tagline": "Un servidor con mods para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "..." },
 
     "info": {
-      "description": "Texto largo de la instancia.\nPuedes usar varias líneas.",
-      "group": "los-compas",
-      "tags": ["survival", "mods", "pvp", "realistic"],
+      "description": "Un servidor con plugins nacido de un gran grupos de amigos que alguna vez se reunireon juntos a crear grandes proyectos.\nhoy es un mundo desolado y en runinas, entra y crea tus propios imperios, deja ser a tu imaginacion y crea tu propio mundo.\n\nEste servidor cuenta con plugins de supervivencia, ademas de un gran grupo de amigos que te ayudaran a crecer en este mundo.",
+      "group": "tunki-studio",
+      "tags": ["survival", "plugins"],
       "screenshots": [
-        "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/imagenes/gymrats/captura1.png",
-        "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/imagenes/gymrats/captura2.png"
+        "https://cdn.discordapp.com/attachments/1517320843565465781/1586554794955247677/Captura_de_pantalla_2026-03-20_172512.png?ex=6b31b9cb&is=6b30684b&hm=a6aaf3c2965f6ef76a4244f27cd0e8c9d08312731ef1349cef0fb625b7625d13&",
+        "https://cdn.discordapp.com/attachments/1517320843565465781/1586554974542897212/Captura_de_pantalla_2026-03-20_172313.png?ex=6b31b9f6&is=6b306876&hm=3ec19ace5dd5a9bcbd100034e2607b3b8b64a13a651a77e87505151ce3367f3c&"
       ],
       "requirements": {
-        "ram_gb": 6,
+        "ram_gb": 4,
         "storage_gb": 4,
         "java": "21 (se instala solo)",
-        "cpu": "Intel i5 / Ryzen 5",
-        "gpu": "GTX 1050 o mejor",
+        "cpu": "Intel i3 / Ryzen 2",
+        "gpu": "Graficos integrados o grafica dedicada",
         "os": "Windows 10 o superior"
       }
     }
