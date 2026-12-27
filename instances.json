@@ -1,6 +1,6 @@
 {
   "Gymrats Fabric": {
-    "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/los-compas2/files.json",
+    "url": "...(lo que ya tienes: url, loadder, verify, ignored, whitelist, status)...",
     "ui": { "tagline": "Un servidor con mods para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "..." },
 
     "info": {
@@ -18,122 +18,6 @@
         "cpu": "Intel i5 / Ryzen 5",
         "gpu": "GTX 1050 o mejor",
         "os": "Windows 10 o superior"
-      }
-    }
-    
-    "loadder": {
-      "minecraft_version": "26.3",
-      "loadder_type": "fabric",
-      "loadder_version": "latest"
-    },
-    "verify": true,
-    "ignored": [
-      "config",
-      "logs",
-      "resourcepacks",
-      "options.txt",
-      "optionsof.txt"
-    ],
-    "whitelist": [
-      "MadmaxOr",
-      "23chiusmatius"
-    ],
-    "whitelistActive": false,
-    "status": {
-      "nameServer": "gymrats",
-      "ip": "Gymratas.exaroton.me",
-      "port": 61882
-    },
-    "ui": {
-      "tagline": "Un servidor con mods para los compas",
-      "badge": "Nuevo",
-      "color": "#ff0000",
-      "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654573817102396/image.png?ex=6b20a67b&is=6b1f54fb&hm=61b025cce431606afd08d39cfc9d6ce9147a621ec523d2cbda7238cf9fd92556&",
-      "bgGradient": {
-        "a": "#470000",
-        "b": "#b30000",
-        "angle": 135
-      }
-    }
-  },
-
-  "gymratas": {
-    "url": "",
-    "loadder": {
-      "minecraft_version": "26.3",
-      "loadder_type": "none",
-      "loadder_version": "none"
-    },
-    "verify": true,
-    "ignored": [
-      "saves",
-      "screenshots",
-      "logs",
-      "crash-reports",
-      "resourcepacks",
-      "shaderpacks",
-      "servers.dat",
-      "options.txt",
-      "optionsof.txt"
-    ],
-    "whitelist": [
-      "MadmaxOr",
-      "23chiusmatius"
-    ],
-    "whitelistActive": false,
-    "status": {
-      "nameServer": "Gymrats",
-      "ip": "Gymratas.exaroton.me",
-      "port": 61882
-    },
-    "ui": {
-      "tagline": "sobrevive",
-      "color": "#fc4103",
-      "image": "https://media.discordapp.net/attachments/1089660721811439716/1562654633388933120/image.png?ex=6b1ffdc9&is=6b1eac49&hm=b646944fdb8fb831786129941d501d38cae749e273edc2ed41adc478e0bd6a2b&format=webp&quality=lossless",
-      "bgGradient": {
-        "a": "#ea9a2a",
-        "b": "#ff4000",
-        "angle": 135
-      }
-    }
-  },
-  "Planeta Vegeta777": {
-    "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/planetav/files.json",
-    "loadder": {
-      "minecraft_version": "1.20.1",
-      "loadder_type": "forge",
-      "loadder_version": "latest"
-    },
-    "verify": true,
-    "ignored": [
-      "saves",
-      "screenshots",
-      "logs",
-      "crash-reports",
-      "resourcepacks",
-      "shaderpacks",
-      "servers.dat",
-      "options.txt",
-      "optionsof.txt"
-    ],
-    "whitelist": [
-      "MadmaxOr",
-      "23chiusmatius"
-    ],
-    "whitelistActive": false,
-    "status": {
-      "nameServer": "planetavegeta777",
-      "ip": "planetavegeta777.exaroton.me",
-      "port": 63035
-    },
-    "ui": {
-      "tagline": "Revive esos tiempos de cuando no chambiabas",
-      "color": "#831cba",
-      "image": "https://media.forgecdn.net/avatars/thumbnails/915/894/256/256/638374188324884907.png",
-      "bgGradient": {
-        "a": "#1a3a6b",
-        "b": "#6b1a4a",
-        "angle": 135
       }
     }
   }
