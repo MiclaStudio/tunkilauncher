@@ -1,24 +1,158 @@
 {
   "Gymrats Fabric": {
-    "url": "...(lo que ya tienes: url, loadder, verify, ignored, whitelist, status)...",
-    "ui": { "tagline": "Un servidor con mods para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "..." },
-
-    "info": {
-      "description": "Texto largo de la instancia.\nPuedes usar varias líneas.",
-      "group": "los-compas",
-      "tags": ["survival", "mods", "pvp", "realistic"],
-      "screenshots": [
-        "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/imagenes/gymrats/captura1.png",
-        "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/imagenes/gymrats/captura2.png"
-      ],
-      "requirements": {
-        "ram_gb": 6,
-        "storage_gb": 4,
-        "java": "21 (se instala solo)",
-        "cpu": "Intel i5 / Ryzen 5",
-        "gpu": "GTX 1050 o mejor",
-        "os": "Windows 10 o superior"
+    "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/los-compas2/files.json",
+    "loadder": {
+      "minecraft_version": "26.3",
+      "loadder_type": "fabric",
+      "loadder_version": "latest"
+    },
+    "verify": true,
+    "ignored": [
+      "config",
+      "logs",
+      "resourcepacks",
+      "options.txt",
+      "optionsof.txt"
+    ],
+    "whitelist": [
+      "MadmaxOr",
+      "23chiusmatius"
+    ],
+    "whitelistActive": true,
+    "status": {
+      "nameServer": "gymrats",
+      "ip": "Gymratas.exaroton.me",
+      "port": 61882
+    },
+    "ui": {
+      "tagline": "Un servidor con mods para los compas",
+      "badge": "Nuevo",
+      "color": "#ff0000",
+      "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654573817102396/image.png?ex=6adac6fb&is=6ad9757b&hm=1de45b3830722e64e10f778893ac34e2739b3b47754a502b142a07933772afcc&",
+      "bgGradient": {
+        "a": "#470000",
+        "b": "#b30000",
+        "angle": 135
       }
+    }
+  },
+  "gymratas": {
+    "url": "",
+    "loadder": {
+      "minecraft_version": "26.3",
+      "loadder_type": "none",
+      "loadder_version": "none"
+    },
+    "verify": true,
+    "ignored": [
+      "saves",
+      "screenshots",
+      "logs",
+      "crash-reports",
+      "resourcepacks",
+      "shaderpacks",
+      "servers.dat",
+      "options.txt",
+      "optionsof.txt"
+    ],
+    "whitelist": [
+      "MadmaxOr",
+      "23chiusmatius"
+    ],
+    "whitelistActive": true,
+    "status": {
+      "nameServer": "Gymrats",
+      "ip": "Gymratas.exaroton.me",
+      "port": 61882
+    },
+    "ui": {
+      "tagline": "sobrevive",
+      "color": "#fc4103",
+      "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654633388933120/image.png?ex=6adac709&is=6ad97589&hm=39f22573ee969072729594abef3d78609c199c25c3b37614b70cd48e1d0a7381&",
+      "bgGradient": {
+        "a": "#ea9a2a",
+        "b": "#ff4000",
+        "angle": 135
+      }
+    }
+  },
+  "Planeta Vegeta777": {
+    "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/planetav/files.json",
+    "loadder": {
+      "minecraft_version": "1.20.1",
+      "loadder_type": "forge",
+      "loadder_version": "latest"
+    },
+    "verify": true,
+    "ignored": [
+      "saves",
+      "screenshots",
+      "logs",
+      "crash-reports",
+      "resourcepacks",
+      "shaderpacks",
+      "servers.dat",
+      "options.txt",
+      "optionsof.txt"
+    ],
+    "whitelist": [
+      "MadmaxOr",
+      "23chiusmatius"
+    ],
+    "whitelistActive": true,
+    "status": {
+      "nameServer": "planetavegeta777",
+      "ip": "planetavegeta777.exaroton.me",
+      "port": 63035
+    },
+    "ui": {
+      "tagline": "Revive esos tiempos de cuando no chambiabas",
+      "color": "#831cba",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/915/894/256/256/638374188324884907.png",
+      "bgGradient": {
+        "a": "#1a3a6b",
+        "b": "#6b1a4a",
+        "angle": 135
+      }
+    }
+  },
+  "cookiesafio": {
+    "url": "https://github.com/MiclaStudio/tunkilauncher/blob/main/instancias/cookiesafio/files.json",
+    "loadder": {
+      "minecraft_version": "1.21.1",
+      "loadder_type": "forge",
+      "loadder_version": "latest"
+    },
+    "verify": true,
+    "ignored": [
+      "saves",
+      "screenshots",
+      "logs",
+      "crash-reports",
+      "resourcepacks",
+      "shaderpacks",
+      "servers.dat",
+      "options.txt",
+      "optionsof.txt"
+    ],
+    "whitelist": [],
+    "whitelistActive": false,
+    "status": {
+      "nameServer": "cookiesafio",
+      "ip": "cookiesafio.nexhost.cc",
+      "port": 25565
+    },
+    "ui": {
+      "tagline": "Un servidor inspirado en la grandiosa serie de dedsafio",
+      "badge": "Nuevo",
+      "color": "#b70606",
+      "image": "https://media.discordapp.net/attachments/1558960740637999135/1563950203168362587/6E35D405-11F8-44D9-9669-112BB2CAE702.png?ex=6adf7da1&is=6ade2c21&hm=6405d6f11600b198ee2de7aedf99536396a924257db3a8f6a66be9cfcd8a5a1c&=&format=webp&quality=lossless",
+      "bgGradient": {
+        "a": "#850000",
+        "b": "#420000",
+        "angle": 135
+      },
+      "featured": true
     }
   }
 }
