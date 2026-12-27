@@ -1,0 +1,24 @@
+{
+  "Gymrats Fabric": {
+    "url": "...(lo que ya tienes: url, loadder, verify, ignored, whitelist, status)...",
+    "ui": { "tagline": "Un servidor con mods para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "..." },
+
+    "info": {
+      "description": "Texto largo de la instancia.\nPuedes usar varias líneas.",
+      "group": "los-compas",
+      "tags": ["survival", "mods", "pvp", "realistic"],
+      "screenshots": [
+        "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/imagenes/gymrats/captura1.png",
+        "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/imagenes/gymrats/captura2.png"
+      ],
+      "requirements": {
+        "ram_gb": 6,
+        "storage_gb": 4,
+        "java": "21 (se instala solo)",
+        "cpu": "Intel i5 / Ryzen 5",
+        "gpu": "GTX 1050 o mejor",
+        "os": "Windows 10 o superior"
+      }
+    }
+  }
+}
