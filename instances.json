@@ -1,6 +1,29 @@
 {
   "Gymrats Fabric": {
     "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/los-compas2/files.json",
+     "loadder": {
+      "minecraft_version": "26.3",
+      "loadder_type": "fabric",
+      "loadder_version": "latest"
+    },
+    "verify": true,
+    "ignored": [
+      "config",
+      "logs",
+      "resourcepacks",
+      "options.txt",
+      "optionsof.txt"
+    ],
+    "whitelist": [
+      "MadmaxOr",
+      "23chiusmatius"
+    ],
+    "whitelistActive": true,
+    "status": {
+      "nameServer": "gymrats",
+      "ip": "Gymratas.exaroton.me",
+      "port": 61882
+   },
     "ui": { "tagline": "Un servidor con mods para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654573817102396/image.png?ex=6adac6fb&is=6ad9757b&hm=1de45b3830722e64e10f778893ac34e2739b3b47754a502b142a07933772afcc&" },
 
     "info": {
