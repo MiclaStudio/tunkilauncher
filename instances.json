@@ -1,7 +1,7 @@
 {
   "Gymrats Fabric": {
     "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/los-compas2/files.json",
-    "ui": { "tagline": "Un servidor con mods para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "..." },
+    "ui": { "tagline": "Un servidor con mods para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654573817102396/image.png?ex=6adac6fb&is=6ad9757b&hm=1de45b3830722e64e10f778893ac34e2739b3b47754a502b142a07933772afcc&" },
 
     "info": {
       "description": "Un servidor con plugins nacido de un gran grupos de amigos que alguna vez se reunireon juntos a crear grandes proyectos.\nhoy es un mundo desolado y en runinas, entra y crea tus propios imperios, deja ser a tu imaginacion y crea tu propio mundo.\n\nEste servidor cuenta con plugins de supervivencia, ademas de un gran grupo de amigos que te ayudaran a crecer en este mundo.",
