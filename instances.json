@@ -1,7 +1,7 @@
-{
+{{
   "Gymrats Fabric": {
     "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/los-compas2/files.json",
-     "loadder": {
+    "loadder": {
       "minecraft_version": "26.3",
       "loadder_type": "fabric",
       "loadder_version": "latest"
@@ -18,73 +18,137 @@
       "MadmaxOr",
       "23chiusmatius"
     ],
-    "whitelistActive": true,
+    "whitelistActive": false,
     "status": {
       "nameServer": "gymrats",
       "ip": "Gymratas.exaroton.me",
       "port": 61882
-   },
-    "ui": { "tagline": "Un servidor con plugins para los compas", "badge": "Nuevo", "color": "#ff0000", "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654573817102396/image.png?ex=6adac6fb&is=6ad9757b&hm=1de45b3830722e64e10f778893ac34e2739b3b47754a502b142a07933772afcc&" },
-
+    },
+    "ui": {
+      "tagline": "Un servidor con mods para todos",
+      "badge": "Nuevo, Survival",
+      "color": "#ff0000",
+      "image": "https://cdn.discordapp.com/attachments/1089660721811439716/1562654573817102396/image.png?ex=6b20a67b&is=6b1f54fb&hm=61b025cce431606afd08d39cfc9d6ce9147a621ec523d2cbda7238cf9fd92556&",
+      "bgGradient": {
+        "a": "#470000",
+        "b": "#b30000",
+        "angle": 135
+      }
+    },
     "info": {
-      "description": "Un servidor con plugins nacido de un gran grupos de amigos que alguna vez se reunireon juntos a crear grandes proyectos.\nhoy es un mundo desolado y en runinas, entra y crea tus propios imperios, deja ser a tu imaginacion y crea tu propio mundo.\n\nEste servidor cuenta con plugins de supervivencia, ademas de un gran grupo de amigos que te ayudaran a crecer en este mundo.",
-      "group": "tunki-studio",
-      "tags": ["survival", "plugins"],
+      "description": "Un servidor con plugins nacido de un gran grupos de amigos que alguna vez se reunireon juntos a crear grandes proyectos.\\nhoy es un mundo desolado y en runinas, entra y crea tus propios imperios, deja ser a tu imaginacion y crea tu propio mundo.\\n\\nEste servidor cuenta con plugins de supervivencia, ademas de un gran grupo de amigos que te ayudaran a crecer en este mundo",
+      "group": "tunkistudio",
+      "tags": [
+        "Survival",
+        "Plugins",
+        "PvP"
+      ],
+      "downloads": 100,
       "screenshots": [
         "https://cdn.discordapp.com/attachments/1517320843565465781/1586554794955247677/Captura_de_pantalla_2026-03-20_172512.png?ex=6b31b9cb&is=6b30684b&hm=a6aaf3c2965f6ef76a4244f27cd0e8c9d08312731ef1349cef0fb625b7625d13&",
         "https://cdn.discordapp.com/attachments/1517320843565465781/1586554974542897212/Captura_de_pantalla_2026-03-20_172313.png?ex=6b31b9f6&is=6b306876&hm=3ec19ace5dd5a9bcbd100034e2607b3b8b64a13a651a77e87505151ce3367f3c&"
-      ],
+      ]
+    }
+  },
+  "Planeta Vegeta777": {
+    "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/planetav/files.json",
+    "loadder": {
+      "minecraft_version": "1.20.1",
+      "loadder_type": "forge",
+      "loadder_version": "latest"
+    },
+    "verify": true,
+    "ignored": [
+      "saves",
+      "screenshots",
+      "logs",
+      "crash-reports",
+      "resourcepacks",
+      "shaderpacks",
+      "servers.dat",
+      "options.txt",
+      "optionsof.txt"
+    ],
+    "whitelist": [
+      "MadmaxOr",
+      "23chiusmatius"
+    ],
+    "whitelistActive": false,
+    "status": {
+      "nameServer": "planetavegeta777",
+      "ip": "planetavegeta777.exaroton.me",
+      "port": 63035
+    },
+    "ui": {
+      "tagline": "Revive esos tiempos de cuando eras pequeño",
+      "badge": "Nuevo, Mods, Survival",
+      "color": "#831cba",
+      "image": "https://media.forgecdn.net/avatars/thumbnails/915/894/256/256/638374188324884907.png",
+      "bgGradient": {
+        "a": "#1a3a6b",
+        "b": "#6b1a4a",
+        "angle": 135
+      }
+    },
+    "info": {
+      "description": "Revive esos tiempos de cuando eras pequeño",
+      "group": "tunkistudio",
+      "downloads": 10000,
       "requirements": {
-        "ram_gb": 4,
-        "storage_gb": 4,
-        "java": "21 (se instala solo)",
-        "cpu": "Intel i3 / Ryzen 2",
-        "gpu": "Graficos integrados o grafica dedicada",
-        "os": "Windows 10 o superior"
+        "ram_gb": 8,
+        "storage_gb": 6,
+        "gpu": "Gráficos integrados o Grafica dedicada",
+        "os": "Windows 11"
       }
     }
   },
   "El HOYO": {
-    "url": "https://raw.githubusercontent.com/MiclaStudio/tunkilauncher/main/instancias/los-compas2/files.json",
-     "loadder": {
-      "minecraft_version": "26.3",
-      "loadder_type": "fabric",
+    "url": "",
+    "loadder": {
+      "minecraft_version": "1.20.1",
+      "loadder_type": "forge",
       "loadder_version": "latest"
     },
     "verify": true,
     "ignored": [
-      "config",
+      "saves",
+      "screenshots",
       "logs",
+      "crash-reports",
       "resourcepacks",
+      "shaderpacks",
+      "servers.dat",
       "options.txt",
       "optionsof.txt"
     ],
-    "whitelist": [
-      "MadmaxOr",
-      "23chiusmatius"
-    ],
-    "whitelistActive": true,
+    "whitelist": [],
+    "whitelistActive": false,
     "status": {
-      "nameServer": "gymrats",
-      "ip": "Gymratas.exaroton.me",
-      "port": 61882
-   },
-    "ui": { "tagline": "Un evento basado en El Hoyo de juans guarnizo", "badge": "Nuevo", "color": "#ff0000", "image": "https://cdn.discordapp.com/attachments/1398498197617381428/1557945330383986779/image.png?ex=6b3122e7&is=6b2fd167&hm=dc2ba94cf2e217cd92f4a7fdf420093114e3cee7892ab6ad85a167f68fde7d88&" },
-
+      "nameServer": "El HOYO",
+      "ip": "",
+      "port": 25565
+    },
+    "ui": {
+      "tagline": "Un evento basado en El Hoyo de juans guarnizo",
+      "badge": "Evento, Nuevo",
+      "color": "#2e7d32",
+      "image": "https://cdn.discordapp.com/attachments/1398498197617381428/1557945330383986779/image.png?ex=6b3122e7&is=6b2fd167&hm=dc2ba94cf2e217cd92f4a7fdf420093114e3cee7892ab6ad85a167f68fde7d88&",
+      "featured": true
+    },
     "info": {
-      "description": "Un servidor con plugins nacido de un gran grupos de amigos que alguna vez se reunireon juntos a crear grandes proyectos.\nhoy es un mundo desolado y en runinas, entra y crea tus propios imperios, deja ser a tu imaginacion y crea tu propio mundo.\n\nEste servidor cuenta con plugins de supervivencia, ademas de un gran grupo de amigos que te ayudaran a crecer en este mundo.",
-      "group": "tunki-studio",
-      "tags": ["Evento", "Mods", "pvp"],
+      "description": "Un evento basado en El Hoyo de juans guarnizo",
+      "tags": [
+        "Evento",
+        "Nuevo",
+        "Mods"
+      ],
+      "downloads": 60,
       "screenshots": [
         "https://cdn.discordapp.com/attachments/1398498197617381428/1557945330383986779/image.png?ex=6b3122e7&is=6b2fd167&hm=dc2ba94cf2e217cd92f4a7fdf420093114e3cee7892ab6ad85a167f68fde7d88&"
       ],
       "requirements": {
-        "ram_gb": 6,
-        "storage_gb": 4,
-        "java": "21 (se instala solo)",
-        "cpu": "Intel i3 / Ryzen 2",
-        "gpu": "Graficos integrados o grafica dedicada",
-        "os": "Windows 10 o superior"
+        "ram_gb": 8,
+        "gpu": "Gráficos integrados o Grafica dedicada"
       }
     }
   }
